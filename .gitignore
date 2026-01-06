@@ -1,0 +1,77 @@
+# =========================
+# Python
+# =========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Qt / QML
+# =========================
+*.qmlc
+*.jsc
+*.qrc
+*.rcc
+.qt/
+*.pro.user*
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+Makefile
+install_manifest.txt
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# =========================
+# macOS Native / Swift / Xcode
+# =========================
+*.dylib
+*.framework
+*.xcworkspace
+*.xcodeproj
+DerivedData/
+.build/
+.swiftpm/
+Package.resolved
+
+# =========================
+# PyInstaller / Packaging
+# =========================
+*.spec
+dist/
+build/
+
+# =========================
+# Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# =========================
+# OS-specific
+# =========================
+Thumbs.db
+
+# =========================
+# Runtime artifacts
+# =========================
+logs/
+cache/
+tmp/
